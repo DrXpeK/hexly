@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="popup.css" />
+    <title>Hexly</title>
+  </head>
+  <body>
+    <header class="app-header">
+      <img src="icons/icon32.png" alt="" class="logo" width="24" height="24" />
+      <h1 class="app-title">Hexly</h1>
+      <span class="version" id="version"></span>
+    </header>
+
+    <main>
+      <button id="pick-btn" class="pick-btn" type="button">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+          <path
+            fill="currentColor"
+            d="M20.71 5.63 18.37 3.3a1 1 0 0 0-1.41 0l-3.12 3.12-1.2-1.2-1.41 1.41 1.05 1.05L4 16.96V20h3.04l8.28-8.28 1.05 1.05 1.41-1.41-1.2-1.2 3.12-3.12a1 1 0 0 0 .01-1.41ZM6.21 18H6v-.21l7.66-7.66.21.21L6.21 18Z"
+          />
+        </svg>
+        <span data-i18n="pickButton">Pick a color</span>
+      </button>
+
+      <p id="unsupported" class="unsupported hidden" data-i18n="unsupported">
+        The EyeDropper isn't available in this browser. Use Chrome, Edge, Brave or Opera 95+.
+      </p>
+
+      <section id="current" class="current hidden" aria-live="polite">
+        <div class="swatch" id="swatch"></div>
+        <div class="formats">
+          <button class="fmt" data-format="hex" type="button" title="Copy">
+            <span class="fmt-label">HEX</span>
+            <span class="fmt-value" id="val-hex"></span>
+            <span class="copy-icon" aria-hidden="true">⧉</span>
+          </button>
+          <button class="fmt" data-format="rgb" type="button" title="Copy">
+            <span class="fmt-label">RGB</span>
+            <span class="fmt-value" id="val-rgb"></span>
+            <span class="copy-icon" aria-hidden="true">⧉</span>
+          </button>
+          <button class="fmt" data-format="hsl" type="button" title="Copy">
+            <span class="fmt-label">HSL</span>
+            <span class="fmt-value" id="val-hsl"></span>
+            <span class="copy-icon" aria-hidden="true">⧉</span>
+          </button>
+          <button class="fmt" data-format="hsv" type="button" title="Copy">
+            <span class="fmt-label">HSV</span>
+            <span class="fmt-value" id="val-hsv"></span>
+            <span class="copy-icon" aria-hidden="true">⧉</span>
+          </button>
+        </div>
+      </section>
+
+      <section class="history">
+        <div class="history-head">
+          <h2 data-i18n="historyTitle">Recent</h2>
+          <button id="clear-btn" class="link-btn" type="button" data-i18n="clear">Clear</button>
+        </div>
+        <div id="history-grid" class="history-grid"></div>
+        <p id="history-empty" class="history-empty" data-i18n="historyEmpty">
+          Colors you pick will appear here.
+        </p>
+      </section>
+
+      <details class="settings">
+        <summary data-i18n="settingsTitle">Settings</summary>
+        <label class="setting-row">
+          <span data-i18n="defaultFormat">Copy format</span>
+          <select id="default-format">
+            <option value="hex">HEX</option>
+            <option value="rgb">RGB</option>
+            <option value="hsl">HSL</option>
+            <option value="hsv">HSV</option>
+          </select>
+        </label>
+        <label class="setting-row">
+          <span data-i18n="autoCopy">Auto-copy after picking</span>
+          <input type="checkbox" id="auto-copy" />
+        </label>
+      </details>
+    </main>
+
+    <footer class="app-footer">
+      <a id="repo-link" href="https://github.com/" target="_blank" rel="noopener noreferrer"
+        data-i18n="sourceCode">Source code</a>
+    </footer>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>

@@ -1,0 +1,11 @@
+{
+  "name": "hexly",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Hexly — a privacy-friendly Chrome color picker & eyedropper extension.",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "appName": {
+    "message": "Hexly — Selector de color y cuentagotas",
+    "description": "Nombre de la extensión."
+  },
+  "appDesc": {
+    "message": "Toma cualquier color de tu pantalla y copia al instante su HEX, RGB, HSL o HSV. Código abierto, sin rastreo y con permisos mínimos.",
+    "description": "Descripción de la extensión."
+  },
+  "actionTitle": {
+    "message": "Hexly — Tomar un color",
+    "description": "Tooltip del botón."
+  },
+  "cmdOpen": {
+    "message": "Abrir Hexly",
+    "description": "Descripción del atajo de teclado."
+  },
+  "pickButton": {
+    "message": "Tomar un color"
+  },
+  "unsupported": {
+    "message": "El cuentagotas no está disponible en este navegador. Usa Chrome, Edge, Brave u Opera 95+."
+  },
+  "historyTitle": {
+    "message": "Recientes"
+  },
+  "clear": {
+    "message": "Borrar"
+  },
+  "historyEmpty": {
+    "message": "Los colores que tomes aparecerán aquí."
+  },
+  "settingsTitle": {
+    "message": "Ajustes"
+  },
+  "defaultFormat": {
+    "message": "Formato al copiar"
+  },
+  "autoCopy": {
+    "message": "Copiar automáticamente al tomar"
+  },
+  "sourceCode": {
+    "message": "Código fuente"
+  },
+  "copied": {
+    "message": "Copiado"
+  },
+  "copyFailed": {
+    "message": "No se pudo copiar"
+  },
+  "pickError": {
+    "message": "No se pudo tomar el color"
+  }
+}

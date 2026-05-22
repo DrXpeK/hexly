@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="hexly" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6A5BFF"/>
+      <stop offset="0.5" stop-color="#B45BFF"/>
+      <stop offset="1" stop-color="#FF6B9D"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#hexly)"
+    d="M64 14 C64 14 28 58 28 82 a36 36 0 0 0 72 0 C100 58 64 14 64 14 Z"/>
+  <ellipse cx="51" cy="74" rx="9" ry="15" fill="#ffffff" opacity="0.55"/>
+</svg>

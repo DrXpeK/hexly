@@ -1,0 +1,54 @@
+{
+  "appName": {
+    "message": "Hexly — Color Picker & Eyedropper",
+    "description": "Extension name shown in the store and toolbar."
+  },
+  "appDesc": {
+    "message": "Pick any color on your screen and instantly copy its HEX, RGB, HSL or HSV. Open source, no tracking, minimal permissions.",
+    "description": "Extension description."
+  },
+  "actionTitle": {
+    "message": "Hexly — Pick a color",
+    "description": "Toolbar button tooltip."
+  },
+  "cmdOpen": {
+    "message": "Open Hexly",
+    "description": "Keyboard shortcut description."
+  },
+  "pickButton": {
+    "message": "Pick a color"
+  },
+  "unsupported": {
+    "message": "The EyeDropper isn't available in this browser. Use Chrome, Edge, Brave or Opera 95+."
+  },
+  "historyTitle": {
+    "message": "Recent"
+  },
+  "clear": {
+    "message": "Clear"
+  },
+  "historyEmpty": {
+    "message": "Colors you pick will appear here."
+  },
+  "settingsTitle": {
+    "message": "Settings"
+  },
+  "defaultFormat": {
+    "message": "Copy format"
+  },
+  "autoCopy": {
+    "message": "Auto-copy after picking"
+  },
+  "sourceCode": {
+    "message": "Source code"
+  },
+  "copied": {
+    "message": "Copied"
+  },
+  "copyFailed": {
+    "message": "Copy failed"
+  },
+  "pickError": {
+    "message": "Could not pick a color"
+  }
+}

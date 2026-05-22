@@ -1,0 +1,17 @@
+# Build output
+dist/
+*.zip
+
+# Dependencies (none at runtime; only if you add tooling)
+node_modules/
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/
+
+# Python cache (icon generator)
+__pycache__/
+*.pyc
