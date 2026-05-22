@@ -8,8 +8,7 @@ import {
   setSettings,
 } from './storage.js';
 
-// Update this to your published repository before release.
-const REPO_URL = 'https://github.com/your-username/hexly';
+const REPO_URL = 'https://github.com/DrXpeK/hexly';
 
 const els = {
   pickBtn: document.getElementById('pick-btn'),

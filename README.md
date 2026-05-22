@@ -85,9 +85,9 @@ store/            Store listing copy + branding SVG
 
 ## Before you publish (one-time)
 
-Replace the placeholder repo URL in two spots with your real GitHub URL:
-- `REPO_URL` in [`extension/popup.js`](extension/popup.js)
-- the links in this README and in [`store/STORE_LISTING.md`](store/STORE_LISTING.md)
+Host [PRIVACY.md](PRIVACY.md) at a public URL (e.g. its raw GitHub URL) — the Chrome Web Store
+requires a reachable privacy-policy link in the listing. See
+[store/STORE_LISTING.md](store/STORE_LISTING.md) for the full submission checklist.
 
 ## Security
 

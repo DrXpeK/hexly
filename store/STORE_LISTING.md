@@ -102,10 +102,10 @@ Branding source vector: `store/icon.svg` (scale to any size you need).
 
 ## Submission checklist
 
-1. [ ] Replace the placeholder repo URL (`REPO_URL` in `extension/popup.js`, links in README and
-       this file) with your real GitHub URL.
-2. [ ] Push the source to a **public** GitHub repository.
-3. [ ] Host `PRIVACY.md` at a public URL and note it for the privacy-policy field.
+1. [x] Repo URL set to https://github.com/DrXpeK/hexly (in `extension/popup.js` and README).
+2. [x] Source pushed to the public GitHub repository: https://github.com/DrXpeK/hexly
+3. [ ] Host `PRIVACY.md` at a public URL (e.g. https://raw.githubusercontent.com/DrXpeK/hexly/main/PRIVACY.md)
+       and note it for the privacy-policy field.
 4. [ ] Run `powershell -File scripts/build.ps1` to produce `dist/hexly-v1.0.0.zip`.
 5. [ ] Create a Chrome Web Store developer account — there is a **one-time US$5 registration fee**.
 6. [ ] Go to the [Developer Dashboard](https://chrome.google.com/webstore/devconsole), click
